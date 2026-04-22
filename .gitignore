@@ -21,6 +21,8 @@ Debug
 # Build dirs
 build
 /build-*
+/output
+/buildimage
 
 # Install dirs
 install
